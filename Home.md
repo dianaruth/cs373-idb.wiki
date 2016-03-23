@@ -4,10 +4,13 @@ Welcome to the cs373-idb wiki!
 ---
 * About
 * Environment Setup
+* Page Diagram
 * RESTful API Documentation
 * Database Design
 * Flask Models
 * Back End Design
 * Front End Design
-* 
+* Search Function
+* Unit Testing
+* Tools and Frameworks Used
 * Meet the Team
