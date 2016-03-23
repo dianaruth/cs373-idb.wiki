@@ -1,8 +1,10 @@
 Welcome to the cs373-idb wiki!
 ---
+Return of the API
+---
 [www.swewars.me](http://www.swewars.me)
 ---
-* About
+* Introduction
 * Page Diagram
 * RESTful API Documentation
 * Database Design
