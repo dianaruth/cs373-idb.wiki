@@ -1,3 +1,4 @@
+Team Name: SWEWars  
 | Name           | Main Role              | GitHub URL                       |
 | -------------- | ---------------------- | -------------------------------- |
 | Diana Ruth     | Front-end Development  | https://github.com/dianaruth     |
