@@ -12,3 +12,12 @@ Clint Ascencio | Back-end Developer | https://github.com/clintascencio
 Tony Serino | Back-end Developer | https://github.com/TonySerino  
 Jamie Barbosa | Front-end Developer | https://github.com/jamiebarbosa  
 Jong Hoon Lim | Back-end Developer | https://github.com/JongHLim  
+
+## What is SWE-Wars for?
+  
+## What problem does SWE-Wars solve?
+  
+## What design principles underlie SWE-Wars?
+  
+## How does SWE-Wars accomplish its goals?
+  
