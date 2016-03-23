@@ -7,3 +7,5 @@ Team Name: **SWEWars**
 | Tony Serino    | Full-stack Development | https://github.com/TonySerino    |  
 | Jamie Barbosa  | Front-end Development  | https://github.com/jamiebarbosa  |  
 | Jong Hoon Lim  | Back-end Development   | https://github.com/JongHLim      |
+
+Jon
