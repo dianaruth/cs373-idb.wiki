@@ -4,7 +4,7 @@ Welcome to the cs373-idb wiki! CS373-idb is a web application project for Profes
   
 Our group is designing an online Star Wars database website called **SWE-Wars**.  
   
-Whether you are a hardcore Star Wars fan or an unfortunate being who has not had the chance to experience the classics, SWEwars.me is for you! Explore the statistics of People, Planets and Species from the Star Wars saga through this online database.
+Whether you are a hardcore Star Wars fan or an unfortunate being who has not had the chance to experience the classics, SWE-Wars is for you! Explore the statistics of People, Planets and Species from the Star Wars saga through this online database.
 
 ## Project Contributors
 Diana Ruth | Front-end Developer | https://github.com/dianaruth  
