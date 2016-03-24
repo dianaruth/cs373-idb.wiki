@@ -14,7 +14,20 @@ ___
 ##<a name='Flask'></a>Flask Models
 Flask models present three categories of content: People, Species and Planets. The models represent how the data interacts with our database.
 ###People
-* **id**: the id of the person
+* **id**: id of the person in the database
+* **name**: name of the person
+* **height**: height of the person
+* **hair_color**: hair color of the person
+* **skin_color**: skin color of the person
+* **eye_color**: eye color of the person
+* **birth_year**: year in which the person was born
+* **gender**: gender of the person
+* **homeworld**: home world of the person
+* **films**: list of films which the person appears in
+* **species**: specie group of the person
+* **vehicles**: vehicles driven by the person
+* **starships**: starships of the person
+* **url**: url for the person's page
 
 ___
 
