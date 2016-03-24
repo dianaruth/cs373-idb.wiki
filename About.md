@@ -1,5 +1,3 @@
-CS373-idb is a web application project for Professor Downing's Software Engineering course at the University of Texas at Austin.  
-
-Our group is designing an online Star Wars database called Return of the API.  
-
-Whether you are a hardcore Star Wars fan or an unfortunate being who has not had the chance to experience the classics, Return of the API is for you! Explore the statistics of People, Planets and Species from the Star Wars saga through this online database.  
+Welcome to Return of the API!
+---
+What is the title that comes to your mind when someone mentions "best sci-fi movie of all time"? Of course, the likely answer is Star Wars! Whether you are a hardcore fan of the saga or an unfortunate being who has not had the chance to experience the classics, you may share a common problem. There are countless people, species and planets within the Star Wars Universe. All this information can be a lot to absorb even for a Star Wars veteran, yet alone a complete "noob". Our [IMDB](http://www.imdb.com/) and [Glenn Downing](http://www.cs.utexas.edu/users/downing/) inspired website is here to help all Star Wars fans out there. By providing detailed information within the film's universe, we hope to make your Star Wars experience more approachable and enjoyable.
