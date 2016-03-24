@@ -1,4 +1,4 @@
-https://github.com/https://github.com/JongHLim
+https://github.com/JongHLim
 ###Roles
 * Back-end Development
 * Environment setup
