@@ -7,15 +7,17 @@ a
 a  
 aa  
 a  
+
+___
+
+
 ##<a name='Flask'></a>Flask Models
-a  
-a  
-a  
-a  
-a  
-a  
-aa  
-a  
+Flask models present three categories of content: People, Species and Planets. The models represent how the data interacts with our database.
+###People
+* **id**: the id of the person
+
+___
+
 ##<a name='Back'></a>Back-end Design
 a  
 a  
@@ -25,6 +27,10 @@ a
 a  
 aa  
 a  
+
+___
+
+
 ## <a name='Front'></a>Front-end Design
 a  
 a  
@@ -34,6 +40,10 @@ a
 a  
 aa  
 a  
+
+___
+
+
 ## <a name='Search'></a>Search Function
 The website will eventually have to implement a search capability. The present search bar is just for looks and performs no task.
 
