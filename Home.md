@@ -21,7 +21,7 @@
 * [Hosting](https://github.com/dianaruth/cs373-idb/wiki/Hosting)
 * [Tools and Frameworks Used](https://github.com/dianaruth/cs373-idb/wiki/Tools-and-Frameworks-Used)
 
-###Meet the Team
+###[Meet the Team](Meet-the-Team)
 Team Name: **SWEWars**
   
 | Name           | Main Role              | GitHub URL                       |  
