@@ -1,5 +1,6 @@
 ##<a name='Database'></a>Database Design
 In Phase I of the project, database implementation is not required.
+
 In the future:
 SQLAlchemy will utilize our Flask models (people, species, planets) to create MySQL database tables on the server.  
 
