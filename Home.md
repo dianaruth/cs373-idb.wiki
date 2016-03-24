@@ -13,7 +13,7 @@
 * [Design](https://github.com/dianaruth/cs373-idb/wiki/Design)
   * [Database Design](Design#Database)
   * [Flask Models](Design#Flask)
-  * [Back End Design](Design#Back)
+  * [Back-end Design](Design#Back)
   * [Front-end Design](Design#Front)
   * [Search Function](Design#Search)
 * [RESTful API Documentation](https://github.com/dianaruth/cs373-idb/wiki/RESTful-API-Documentation)
