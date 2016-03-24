@@ -1,6 +1,6 @@
 https://github.com/dianaruth  
 ###Roles
-* Team Leader
+* Team Leader (Phase I)
 * Front-end Development
 
 ###Bio
