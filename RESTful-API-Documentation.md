@@ -84,8 +84,12 @@ We received the following JSON response...
 
 ###GET REQUEST Species from the Star Wars API
 `/species`  
-We scraped three people data from the [Star Wars API](https://swapi.co/) using ids of 1, 2, 3.  
+We scraped three species data from the [Star Wars API](https://swapi.co/) using ids of 1, 2, 3.  
 
+
+###GET REQUEST Planets from the Star Wars API
+`/planets`  
+We scraped three planets data from the [Star Wars API](https://swapi.co/) using ids of 1, 2, 3.  
 ```  
 {
                 'population': '200000',
@@ -107,6 +111,3 @@ We scraped three people data from the [Star Wars API](https://swapi.co/) using i
                     ['http://www.swapi.co/api/films/5/', 'http://www.swapi.co/api/films/4/', 'http://www.swapi.co/api/films/6/', 'http://www.swapi.co/api/films/3/', 'http://www.swapi.co/api/films/1/']
 }
 ```  
-
-###GET REQUEST Planets from the Star Wars API
-`/planets`
