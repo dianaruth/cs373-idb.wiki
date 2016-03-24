@@ -31,3 +31,24 @@ Computer Science student from Austin. Hobbies are video games and martial arts. 
 
 ___
 
+#<a name='Jamie'></a>Jamie Barbosa
+https://github.com/jamiebarbosa
+###Roles
+* Front-end Development
+* Wiki/Technical Writer
+
+###Bio
+Senior CS student from Schertz, Tx. Loves travel and adventure. Hoping to move to NYC after graduation. Puppies are the best animals. I don't like writing about myself.
+
+___
+
+#<a name='Jong'></a>Jong Hoon Lim
+https://github.com/JongHLim
+###Roles
+* Back-end Development
+* Environment setup
+* Deployment
+* Wiki/Technical Writer
+
+###Bio
+A computer science student originally from Seoul, South Korea. Interests include bodybuilding and Texas hold'em. Once quadrupled his money playing poker for 15 minutes... then lost it all the next day.
