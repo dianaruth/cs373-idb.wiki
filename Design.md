@@ -61,7 +61,7 @@ In app.js, each path is defined and given a partial HTML file to load in each ca
 * all items  
   * For each of people, planets, and species, there is an Angular service that gets all data for the respective model from the back end of the application in the form of a JSON object. The service then passes this JSON object to the respective controller for parsing.
 * one item
-  * For each of people, planets, and species, there is an Angular service that gets a specific JSON object from the back end based on an ID that is passed into the service call. The service then passes this JSON object to the respective controller for parsing.
+  * For each of people, planets, and species, there is an Angular service that gets a specific JSON object from the back end based on an ID that is passed into the service call. The service then passes this JSON object to the respective controller for parsing.  
 ###controllers.js
 * table controllers
   * There is a table controller for people, planets, and species. Each of these table controllers uses its respective service that returns all items so that all of the items can be viewed in the table. The table controllers store the field and order that the table should be sorted by so that the user can change the order of the table based on any of its fields. It also calls to its respective service to get all of the data for its model and stores it in the controller's scope, which is then displayed by the table partial.
