@@ -36,6 +36,7 @@ Flask Models used for Return of the API:
 For our main back-end language, we used Python 3.4.  
 
 ###Flask  
+We used Flask for our Python web development framework.
 
 ###SQLAlchemy  
 
