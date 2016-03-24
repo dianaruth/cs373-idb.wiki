@@ -49,7 +49,6 @@ https://github.com/JongHLim
 * Back-end Development
 * Unit Testing
 * Environment Setup
-* Deployment
 * Wiki/Technical Writer
 
 ###Bio
