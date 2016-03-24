@@ -32,8 +32,11 @@ Flask Models used for Return of the API:
 | url |  | url |
 
 ##<a name='Back'></a>Back-end Design
-
-JON
+###Python  
+###Flask
+###SQLAlchemy
+###MySQL (In the later phases)
+###[Star Wars API](http://swapi.co/)
 
 ___
 
