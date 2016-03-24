@@ -6,7 +6,7 @@
   * [Diana Ruth](https://github.com/dianaruth/cs373-idb/wiki/Diana-Ruth)
   * [Clint Ascencio](https://github.com/dianaruth/cs373-idb/wiki/Clint-Ascencio)
   * [Tony Serino](https://github.com/dianaruth/cs373-idb/wiki/Tony-Serino)
-  * [Jamie Barbosa]()
+  * [Jamie Barbosa](https://github.com/dianaruth/cs373-idb/wiki/Jamie-Barbosa)
   * [Jong Hoon Lim]()
 * [Page Diagram](https://github.com/dianaruth/cs373-idb/wiki/Page-Diagram)
 * [RESTful API Documentation](https://github.com/dianaruth/cs373-idb/wiki/RESTful-API-Documentation)
@@ -27,5 +27,5 @@ Team Name: **SWEWars**
 | [Diana Ruth](https://github.com/dianaruth/cs373-idb/wiki/Diana-Ruth)     | Front-end Development  | https://github.com/dianaruth     |  
 | [Clint Ascencio](https://github.com/dianaruth/cs373-idb/wiki/Clint-Ascencio) | Back-end Development   | https://github.com/clintascencio |  
 | [Tony Serino](https://github.com/dianaruth/cs373-idb/wiki/Tony-Serino)    | Full-stack Development | https://github.com/TonySerino    |  
-| Jamie Barbosa  | Front-end Development  | https://github.com/jamiebarbosa  |  
+| [Jamie Barbosa](https://github.com/dianaruth/cs373-idb/wiki/Jamie-Barbosa)  | Front-end Development  | https://github.com/jamiebarbosa  |  
 | Jong Hoon Lim  | Back-end Development   | https://github.com/JongHLim      |
