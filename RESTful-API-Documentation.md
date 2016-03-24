@@ -5,7 +5,7 @@ For Phase I of the project, static contents were used to display the three model
 ###GET REQUEST People from the Star Wars API
 `/people`  
 We scraped three people data from the [Star Wars API](https://swapi.co/).  
-1. **Luke Skywalker**  
+* **Luke Skywalker**  
 We received the following JSON response...  
 ```
 {
@@ -32,7 +32,7 @@ We received the following JSON response...
  }
 ```
 
-2. **C-3PO**
+* **C-3PO**
 ```
 {
                 'edited': '2014-12-20T21:17:50.309000Z',
