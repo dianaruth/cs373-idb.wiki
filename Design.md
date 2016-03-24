@@ -12,9 +12,8 @@ ___
 
 
 ##<a name='Flask'></a>Flask Models
-Flask models present three categories of content: People, Species and Planets. The models represent how the data interacts with our database.
-###People
-
+Flask models present three categories of content: People, Species and Planets. The models represent how the data interacts with our database.  
+Flask Models used for Return of the API:
 | People | Species | Planets |
 | ------ | ------- | ------- |
 | id | id | id |
