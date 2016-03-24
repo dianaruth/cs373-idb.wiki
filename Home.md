@@ -1,8 +1,6 @@
-Welcome to the cs373-idb wiki!
+Return of the API 
 ---
-Return of the API
----
-[www.swewars.me](http://www.swewars.me)
+[www.swewars.me](http://www.swewars.me)  
 ---
 * [About](https://github.com/dianaruth/cs373-idb/wiki/About)
 * [Page Diagram](https://github.com/dianaruth/cs373-idb/wiki/Page-Diagram)
