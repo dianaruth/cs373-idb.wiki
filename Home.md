@@ -15,3 +15,13 @@ Return of the API
 * [Unit Testing](https://github.com/dianaruth/cs373-idb/wiki/Unit-Testing)
 * [Hosting](https://github.com/dianaruth/cs373-idb/wiki/Hosting)
 * [Tools and Frameworks Used](https://github.com/dianaruth/cs373-idb/wiki/Tools-and-Frameworks-Used)
+
+Team Name: **SWEWars**
+  
+| Name           | Main Role              | GitHub URL                       |  
+| -------------- | ---------------------- | -------------------------------- |  
+| Diana Ruth     | Front-end Development  | https://github.com/dianaruth     |  
+| Clint Ascencio | Back-end Development   | https://github.com/clintascencio |  
+| Tony Serino    | Full-stack Development | https://github.com/TonySerino    |  
+| Jamie Barbosa  | Front-end Development  | https://github.com/jamiebarbosa  |  
+| Jong Hoon Lim  | Back-end Development   | https://github.com/JongHLim      |
