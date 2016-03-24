@@ -7,7 +7,7 @@
   * [Clint Ascencio](https://github.com/dianaruth/cs373-idb/wiki/Clint-Ascencio)
   * [Tony Serino](https://github.com/dianaruth/cs373-idb/wiki/Tony-Serino)
   * [Jamie Barbosa](https://github.com/dianaruth/cs373-idb/wiki/Jamie-Barbosa)
-  * [Jong Hoon Lim]()
+  * [Jong Hoon Lim](https://github.com/dianaruth/cs373-idb/wiki/Jong-Hoon-Lim)
 * [Page Diagram](https://github.com/dianaruth/cs373-idb/wiki/Page-Diagram)
 * [RESTful API Documentation](https://github.com/dianaruth/cs373-idb/wiki/RESTful-API-Documentation)
 * [Database Design](https://github.com/dianaruth/cs373-idb/wiki/Database-Design)
@@ -28,4 +28,4 @@ Team Name: **SWEWars**
 | [Clint Ascencio](https://github.com/dianaruth/cs373-idb/wiki/Clint-Ascencio) | Back-end Development   | https://github.com/clintascencio |  
 | [Tony Serino](https://github.com/dianaruth/cs373-idb/wiki/Tony-Serino)    | Full-stack Development | https://github.com/TonySerino    |  
 | [Jamie Barbosa](https://github.com/dianaruth/cs373-idb/wiki/Jamie-Barbosa)  | Front-end Development  | https://github.com/jamiebarbosa  |  
-| Jong Hoon Lim  | Back-end Development   | https://github.com/JongHLim      |
+| [Jong Hoon Lim](https://github.com/dianaruth/cs373-idb/wiki/Jong-Hoon-Lim)  | Back-end Development   | https://github.com/JongHLim      |
