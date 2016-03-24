@@ -59,6 +59,7 @@ We received the following JSON response...
 ```
 
 * **33BBY**  
+We received the following JSON response...  
 ```
 {
                 'edited': '2014-12-20T21:17:50.311000Z',
@@ -85,11 +86,87 @@ We received the following JSON response...
 ###GET REQUEST Species from the Star Wars API
 `/species`  
 We scraped three species data from the [Star Wars API](https://swapi.co/) using ids of 1, 2, 3.  
+* **Human**  
+We received the following JSON response...  
+```  
+{
+                'classification': 'mammal',
+                'hair_colors': 'blonde, brown, black, red',
+                'eye_colors': 'brown, blue, green, hazel, grey, amber',
+                'id': 1,
+                'created': '2014-12-10T13:52:11.567000Z',
+                'language': 'Galactic Basic',
+                'url': 'http://www.swapi.co/api/species/1/',
+                'edited': '2015-04-17T06:59:55.850671Z',
+                'films': 
+                    ['http://www.swapi.co/api/films/7/', 'http://www.swapi.co/api/films/5/', 'http://www.swapi.co/api/films/4/', 'http://www.swapi.co/api/films/6/', 'http://www.swapi.co/api/films/3/', 'http://www.swapi.co/api/films/2/', 'http://www.swapi.co/api/films/1/'],
+                'name': 'Human',
+                'designation': 'sentient',
+                'average_height': '180',
+                'homeworld': 'http://www.swapi.co/api/planets/9/',
+                'skin_colors': 'caucasian, black, asian, hispanic',
+                'people': 
+                    ['http://www.swapi.co/api/people/1/', 'http://www.swapi.co/api/people/4/', 'http://www.swapi.co/api/people/5/', 'http://www.swapi.co/api/people/6/', 'http://www.swapi.co/api/people/7/', 'http://www.swapi.co/api/people/9/', 'http://www.swapi.co/api/people/10/', 'http://www.swapi.co/api/people/11/', 'http://www.swapi.co/api/people/12/', 'http://www.swapi.co/api/people/14/', 'http://www.swapi.co/api/people/18/', 'http://www.swapi.co/api/people/19/', 'http://www.swapi.co/api/people/21/', 'http://www.swapi.co/api/people/22/', 'http://www.swapi.co/api/people/25/', 'http://www.swapi.co/api/people/26/', 'http://www.swapi.co/api/people/28/', 'http://www.swapi.co/api/people/29/', 'http://www.swapi.co/api/people/32/', 'http://www.swapi.co/api/people/34/', 'http://www.swapi.co/api/people/35/', 'http://www.swapi.co/api/people/43/', 'http://www.swapi.co/api/people/51/', 'http://www.swapi.co/api/people/60/', 'http://www.swapi.co/api/people/61/', 'http://www.swapi.co/api/people/62/', 'http://www.swapi.co/api/people/66/', 'http://www.swapi.co/api/people/67/', 'http://www.swapi.co/api/people/68/', 'http://www.swapi.co/api/people/69/', 'http://www.swapi.co/api/people/74/', 'http://www.swapi.co/api/people/81/', 'http://www.swapi.co/api/people/84/', 'http://www.swapi.co/api/people/85/', 'http://www.swapi.co/api/people/86/'],
+                'average_lifespan': '120'
+            }
+```  
+
+* **Droid**  
+We received the following JSON response...  
+```  
+{
+                'classification': 'artificial',
+                'hair_colors': 'n/a',
+                'eye_colors': 'n/a',
+                'id': 2,
+                'created': '2014-12-10T15:16:16.259000Z',
+                'language': 'n/a',
+                'url': 'http://www.swapi.co/api/species/2/',
+                'edited': '2015-04-17T06:59:43.869528Z',
+                'films': 
+                    ['http://www.swapi.co/api/films/7/', 'http://www.swapi.co/api/films/5/', 'http://www.swapi.co/api/films/4/', 'http://www.swapi.co/api/films/6/', 'http://www.swapi.co/api/films/3/', 'http://www.swapi.co/api/films/2/', 'http://www.swapi.co/api/films/1/'],
+                'name': 'Droid',
+                'designation': 'sentient',
+                'average_height': 'n/a',
+                'homeworld': None,
+                'skin_colors': 'n/a',
+                'people': 
+                    ['http://www.swapi.co/api/people/2/', 'http://www.swapi.co/api/people/3/', 'http://www.swapi.co/api/people/8/', 'http://www.swapi.co/api/people/23/', 'http://www.swapi.co/api/people/87/'],
+                'average_lifespan': 'indefinite'
+            }
+```  
+
+* **Wookiee**  
+We received the following JSON response...  
+```  
+{
+                'classification': 'mammal',
+                'hair_colors': 'black, brown',
+                'eye_colors': 'blue, green, yellow, brown, golden, red',
+                'id': 3,
+                'created': '2014-12-10T16:44:31.486000Z',
+                'language': 'Shyriiwook',
+                'url': 'http://www.swapi.co/api/species/3/',
+                'edited': '2015-01-30T21:23:03.074598Z',
+                'films': 
+                    ['http://www.swapi.co/api/films/7/', 'http://www.swapi.co/api/films/6/', 'http://www.swapi.co/api/films/3/', 'http://www.swapi.co/api/films/2/', 'http://www.swapi.co/api/films/1/'],
+                'name': 'Wookiee',
+                'designation': 'sentient',
+                'average_height': '210',
+                'homeworld': 'http://www.swapi.co/api/planets/14/',
+                'skin_colors': 'gray',
+                'people': 
+                    ['http://www.swapi.co/api/people/13/', 'http://www.swapi.co/api/people/80/'],
+                'average_lifespan': '400'
+            }
+```  
 
 
 ###GET REQUEST Planets from the Star Wars API
 `/planets`  
 We scraped three planets data from the [Star Wars API](https://swapi.co/) using ids of 1, 2, 3.  
+* **Tatooine**  
+We received the following JSON response...  
 ```  
 {
                 'population': '200000',
@@ -110,4 +187,51 @@ We scraped three planets data from the [Star Wars API](https://swapi.co/) using 
                 'films': 
                     ['http://www.swapi.co/api/films/5/', 'http://www.swapi.co/api/films/4/', 'http://www.swapi.co/api/films/6/', 'http://www.swapi.co/api/films/3/', 'http://www.swapi.co/api/films/1/']
 }
+```  
+
+* **Alderaan**
+We received the following JSON response...  
+```  
+{
+                'population': '2000000000',
+                'residents':
+                    ['http://www.swapi.co/api/people/5/', 'http://www.swapi.co/api/people/68/', 'http://www.swapi.co/api/people/81/'],
+                'id': 2,
+                'created': '2014-12-10T11:35:48.479000Z',
+                'edited': '2014-12-20T20:58:18.420000Z',
+                'url': 'http://www.swapi.co/api/planets/2/',
+                'name': 'Alderaan',
+                'surface_water': '40',
+                'rotation_period': '24',
+                'orbital_period': '364',
+                'climate': 'temperate',
+                'terrain': 'grasslands, mountains',
+                'gravity': '1 standard',
+                'diameter': '12500',
+                'films': 
+                    ['http://www.swapi.co/api/films/6/', 'http://www.swapi.co/api/films/1/']
+            }
+```  
+
+* **Yavin IV**  
+We received the following JSON response...  
+```  
+{
+                'population': '1000',
+                'residents': [],
+                'id': 3,
+                'created': '2014-12-10T11:37:19.144000Z',
+                'edited': '2014-12-20T20:58:18.421000Z',
+                'url': 'http://www.swapi.co/api/planets/3/',
+                'name': 'Yavin IV',
+                'surface_water': '8',
+                'rotation_period': '24',
+                'orbital_period': '4818',
+                'climate': 'temperate, tropical',
+                'terrain': 'jungle, rainforests',
+                'gravity': '1 standard',
+                'diameter': '10200',
+                'films': 
+                    ['http://www.swapi.co/api/films/1/']
+            }
 ```  
