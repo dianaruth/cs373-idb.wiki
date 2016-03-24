@@ -1,6 +1,6 @@
 ###Return of the API
 * [Home](https://github.com/dianaruth/cs373-idb/wiki)
-* [About](https://github.com/dianaruth/cs373-idb/wiki/About)
+* [Introduction](https://github.com/dianaruth/cs373-idb/wiki/Introduction)
   * [Meet the Team](https://github.com/dianaruth/cs373-idb/wiki/Meet-the-Team)
     * [Diana Ruth](Meet-the-Team#Diana)
     * [Clint Ascencio](Meet-the-Team#Clint)
