@@ -4,7 +4,7 @@
 
 * [About](https://github.com/dianaruth/cs373-idb/wiki/About)
   * [Diana Ruth](https://github.com/dianaruth/cs373-idb/wiki/Diana-Ruth)
-  * [Clint Ascencio]()
+  * [Clint Ascencio](https://github.com/dianaruth/cs373-idb/wiki/Clint-Ascencio)
   * [Tony Serino]()
   * [Jamie Barbosa]()
   * [Jong Hoon Lim]()
@@ -25,7 +25,7 @@ Team Name: **SWEWars**
 | Name           | Main Role              | GitHub URL                       |  
 | -------------- | ---------------------- | -------------------------------- |  
 | [Diana Ruth](https://github.com/dianaruth/cs373-idb/wiki/Diana-Ruth)     | Front-end Development  | https://github.com/dianaruth     |  
-| Clint Ascencio | Back-end Development   | https://github.com/clintascencio |  
+| [Clint Ascencio](https://github.com/dianaruth/cs373-idb/wiki/Clint-Ascencio) | Back-end Development   | https://github.com/clintascencio |  
 | Tony Serino    | Full-stack Development | https://github.com/TonySerino    |  
 | Jamie Barbosa  | Front-end Development  | https://github.com/jamiebarbosa  |  
 | Jong Hoon Lim  | Back-end Development   | https://github.com/JongHLim      |
