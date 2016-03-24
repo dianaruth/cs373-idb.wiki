@@ -1,5 +1,6 @@
 https://github.com/dianaruth  
 ###Roles
-* Front-End Development
+* Team Leader
+* Front-end Development
 
 ###Bio
