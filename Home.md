@@ -26,8 +26,8 @@ Team Name: **SWEWars**
   
 | Name           | Main Role              | GitHub URL                       |  
 | -------------- | ---------------------- | -------------------------------- |  
-| [Diana Ruth](https://github.com/dianaruth/cs373-idb/wiki/Diana-Ruth)     | Front-end Development  | https://github.com/dianaruth     |  
-| [Clint Ascencio](https://github.com/dianaruth/cs373-idb/wiki/Clint-Ascencio) | Back-end Development   | https://github.com/clintascencio |  
-| [Tony Serino](https://github.com/dianaruth/cs373-idb/wiki/Tony-Serino)    | Full-stack Development | https://github.com/TonySerino    |  
-| [Jamie Barbosa](https://github.com/dianaruth/cs373-idb/wiki/Jamie-Barbosa)  | Front-end Development  | https://github.com/jamiebarbosa  |  
-| [Jong Hoon Lim](https://github.com/dianaruth/cs373-idb/wiki/Jong-Hoon-Lim)  | Back-end Development   | https://github.com/JongHLim      |
+| [Diana Ruth](Meet-the-Team#Diana)     | Front-end Development  | https://github.com/dianaruth     |  
+| [Clint Ascencio](Meet-the-Team#Clint) | Back-end Development   | https://github.com/clintascencio |  
+| [Tony Serino](Meet-the-Team#Tony)    | Full-stack Development | https://github.com/TonySerino    |  
+| [Jamie Barbosa](Meet-the-Team#Jamie)  | Front-end Development  | https://github.com/jamiebarbosa  |  
+| [Jong Hoon Lim](Meet-the-Team#Jong)  | Back-end Development   | https://github.com/JongHLim      |
