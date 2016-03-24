@@ -47,6 +47,7 @@ ___
 https://github.com/JongHLim
 ###Roles
 * Back-end Development
+* Unit Testing
 * Environment Setup
 * Deployment
 * Wiki/Technical Writer
