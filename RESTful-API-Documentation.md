@@ -85,7 +85,7 @@ We received the following JSON response...
 
 ###GET REQUEST Species from the Star Wars API
 `/species`  
-We scraped three species data from the [Star Wars API](https://swapi.co/) using ids of 1, 2, 3.  
+We either scraped all three species data from the [Star Wars API](https://swapi.co/) by calling `get_species_data` (which used ids of 1, 2, 3) or just the data for one specie by feeding the id to `get_s_data`.  
 * **Human**  
 We received the following JSON response...  
 ```  
