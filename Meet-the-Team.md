@@ -3,6 +3,7 @@ https://github.com/dianaruth
 ###Roles
 * Team Leader (Phase I)
 * Front-end Development
+* Initialize Project
 
 ###Bio
 
@@ -12,7 +13,7 @@ ___
 https://github.com/clintascencio
 ###Roles
 * Back-end Development
-* Environment setup
+* Environment Setup
 * Deployment
 
 ###Bio
@@ -23,7 +24,7 @@ ___
 https://github.com/TonySerino
 ###Roles
 * Full-stack Development
-* Environment setup
+* Environment Setup
 * Deployment
 
 ###Bio
@@ -46,7 +47,7 @@ ___
 https://github.com/JongHLim
 ###Roles
 * Back-end Development
-* Environment setup
+* Environment Setup
 * Deployment
 * Wiki/Technical Writer
 
