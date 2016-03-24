@@ -1,4 +1,4 @@
-#Travis
+#Travis CI
 We've hooked our GitHub repo up to Travis CI so they can run our tests for us. Travis receives your project, builds, configures, and tests. If Travis succeeded, awesome you're good to go. If not, we've got issues. The great thing about Travis is that it tells you where to look for failures even if it failed during a build.
 
 #Apiary
