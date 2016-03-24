@@ -33,10 +33,16 @@ Flask Models used for Return of the API:
 
 ##<a name='Back'></a>Back-end Design
 ###Python  
-###Flask
-###SQLAlchemy
-###MySQL (In the later phases)
-###[Star Wars API](http://swapi.co/)
+For our main back-end language, we used Python 3.4.  
+
+###Flask  
+
+###SQLAlchemy  
+
+###MySQL (In the later phases)  
+
+###[Star Wars API](http://swapi.co/)  
+
 
 ___
 
