@@ -5,6 +5,7 @@ For Phase I of the project, static contents were used to display the three model
 ###GET REQUEST People from the Star Wars API
 `/people`  
 We scraped three people data from the [Star Wars API](https://swapi.co/).  
+
 * **Luke Skywalker**  
 We received the following JSON response...  
 ```
@@ -32,7 +33,8 @@ We received the following JSON response...
  }
 ```
 
-* **C-3PO**
+* **C-3PO**  
+We received the following JSON response...  
 ```
 {
                 'edited': '2014-12-20T21:17:50.309000Z',
@@ -53,8 +55,32 @@ We received the following JSON response...
                 'mass': '75',
                 'films': 
                     ['http://www.swapi.co/api/films/5/', 'http://www.swapi.co/api/films/4/', 'http://www.swapi.co/api/films/6/', 'http://www.swapi.co/api/films/3/', 'http://www.swapi.co/api/films/2/', 'http://www.swapi.co/api/films/1/']
-            }
+}
 ```
+
+* **33BBY**  
+```
+{
+                'edited': '2014-12-20T21:17:50.311000Z',
+                'hair_color': 'n/a',
+                'id': 3,
+                'species': ['http://www.swapi.co/api/species/2/'],
+                'gender': 'n/a',
+                'created': '2014-12-10T15:11:50.376000Z',
+                'height': '96',
+                'skin_color': 'white, blue',
+                'url': 'http://www.swapi.co/api/people/3/',
+                'birth_year': '33BBY',
+                'name': 'R2-D2',
+                'eye_color': 'red',
+                'starships': [],
+                'vehicles': [],
+                'homeworld': 'http://www.swapi.co/api/planets/8/',
+                'mass': '32',
+                'films': 
+                    ['http://www.swapi.co/api/films/5/', 'http://www.swapi.co/api/films/4/', 'http://www.swapi.co/api/films/6/', 'http://www.swapi.co/api/films/3/', 'http://www.swapi.co/api/films/2/', 'http://www.swapi.co/api/films/1/', 'http://www.swapi.co/api/films/7/']
+}
+```  
 
 ###GET REQUEST Species from the Star Wars API
 `/species`
