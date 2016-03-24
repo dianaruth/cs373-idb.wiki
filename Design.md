@@ -34,12 +34,3 @@ a
 a  
 aa  
 a  
-## <a name='RESTful'></a>RESTful API Documentation
-a  
-a  
-a  
-a  
-a  
-a  
-aa  
-a  
