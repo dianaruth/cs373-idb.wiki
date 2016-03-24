@@ -32,6 +32,8 @@ Flask Models used for Return of the API:
 | url |  | url |
 
 ##<a name='Back'></a>Back-end Design
+###Summary  
+For Phase 1 of the project, we are using Flask via a file called app.py to make calls to an external database called the Star Wars API (SWAPI) and return JSON objects for requested data. For each of people, planets, and species, app.py gets data from SWAPI for the first three items and adds a description hard-coded into app.py from Wookieepedia. It then returns a JSON object of the first three items with their data and descriptions. Additionally, app.py can return a JSON object for a specific person, planet, or species based on an ID passed into the call. These functions in app.py are called by Angular services so that the front end can serve the data. In the next phase, we will replace these calls with calls to our own database.
 ###Python  
 For our main back-end language, we used Python 3.4.  
 
@@ -54,7 +56,7 @@ ___
 ## <a name='Front'></a>Front-end Design
 The front end of the web application is constructed with AngularJS, a JavaScript framework created by Google. AngularJS is based on the model-view-controller design pattern.  
 ###app.js  
-In app.js, each path is defined and given a partial HTML file to load in each case. Each partial has a controller associated with it. There is a table partial for people, planets, and species. There are detail partials for people, planets, and species as well. Finally, there is a partial for the about page.
+In app.js, each path is defined and given a partial HTML file to load in each case. Each partial has a controller associated with it. There is a table partial for people, planets, and species. There are detail partials for people, planets, and species as well. Finally, there is a partial for the about page.  
 ###services.js
 * all items  
   * For each of people, planets, and species, there is an Angular service that gets all data for the respective model from the back end of the application in the form of a JSON object. The service then passes this JSON object to the respective controller for parsing.
