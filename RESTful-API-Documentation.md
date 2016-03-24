@@ -4,7 +4,7 @@ For Phase I of the project, static contents were used to display the three model
 
 ###GET REQUEST People from the Star Wars API
 `/people`  
-We either scraped all three people data from the [Star Wars API](https://swapi.co/) by calling `get_people_data' (which used ids of 1, 2, 3) or just the data for one person by feeding the id to `get_person_data'.  
+We either scraped all three people data from the [Star Wars API](https://swapi.co/) by calling `get_people_data` (which used ids of 1, 2, 3) or just the data for one person by feeding the id to `get_person_data'.  
 
 * **Luke Skywalker**  
 We received the following JSON response...  
