@@ -1,12 +1,8 @@
 ##<a name='Database'></a>Database Design
-a  
-a  
-a  
-a  
-a  
-a  
-aa  
-a  
+In Phase I of the project, database implementation is not required.
+In the future:
+SQLAlchemy will utilize our Flask models (people, species, planets) to create MySQL database tables on the server.  
+There will be a production and a testing database. The reasoning is to manipulate data in the testing database only during development to prevent corruption of the production database.
 
 ___
 
