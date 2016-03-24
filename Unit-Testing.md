@@ -1,1 +1,2 @@
-Unit testing is not available at Phase I of the project. Stay tuned for Phase II!
+For Phase I of the project, unit testing the interaction with MySQL is not possible since database setup is not required.  
+As of now, we are testing our People, Species, Planets models' init capabilities.
