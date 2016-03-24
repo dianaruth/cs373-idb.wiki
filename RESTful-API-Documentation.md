@@ -4,7 +4,7 @@ For Phase I of the project, static contents were used to display the three model
 
 ###GET REQUEST People from the Star Wars API
 `/people`  
-We scraped three people data from the [Star Wars API](https://swapi.co/).  
+We scraped three people data from the [Star Wars API](https://swapi.co/) using ids of 1, 2, 3.  
 
 * **Luke Skywalker**  
 We received the following JSON response...  
@@ -83,7 +83,30 @@ We received the following JSON response...
 ```  
 
 ###GET REQUEST Species from the Star Wars API
-`/species`
+`/species`  
+We scraped three people data from the [Star Wars API](https://swapi.co/) using ids of 1, 2, 3.  
+
+```  
+{
+                'population': '200000',
+                'residents':
+                    ['http://www.swapi.co/api/people/1/', 'http://www.swapi.co/api/people/2/', 'http://www.swapi.co/api/people/4/', 'http://www.swapi.co/api/people/6/', 'http://www.swapi.co/api/people/7/', 'http://www.swapi.co/api/people/8/', 'http://www.swapi.co/api/people/9/', 'http://www.swapi.co/api/people/11/', 'http://www.swapi.co/api/people/43/', 'http://www.swapi.co/api/people/62/'],
+                'id': 1,
+                'created': '2014-12-09T13:50:49.641000Z',
+                'edited': '2014-12-21T20:48:04.175778Z',
+                'url': 'http://www.swapi.co/api/planets/1/',
+                'name': 'Tatooine',
+                'surface_water': '1',
+                'rotation_period': '23',
+                'orbital_period': '304',
+                'climate': 'arid',
+                'terrain': 'desert',
+                'gravity': '1 standard',
+                'diameter': '10465',
+                'films': 
+                    ['http://www.swapi.co/api/films/5/', 'http://www.swapi.co/api/films/4/', 'http://www.swapi.co/api/films/6/', 'http://www.swapi.co/api/films/3/', 'http://www.swapi.co/api/films/1/']
+}
+```  
 
 ###GET REQUEST Planets from the Star Wars API
 `/planets`
