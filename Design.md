@@ -40,8 +40,7 @@ ___
 
 ## <a name='Front'></a>Front-end Design
 
-JAMIE
-
+jamie
 ___
 
 
