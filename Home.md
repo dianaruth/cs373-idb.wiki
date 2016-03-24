@@ -14,7 +14,7 @@
   * [Flask Models](Design#Flask)
   * [Back End Design](Design#Back)
   * [Front-end Design](Design#Front)
-  * [RESTful API Documentation](Design#RESTful)
+* [RESTful API Documentation](https://github.com/dianaruth/cs373-idb/wiki/RESTful-API-Documentation)
 * [Search Function](https://github.com/dianaruth/cs373-idb/wiki/Search-Function)
 * [Unit Testing](https://github.com/dianaruth/cs373-idb/wiki/Unit-Testing)
 * [Hosting](https://github.com/dianaruth/cs373-idb/wiki/Hosting)
