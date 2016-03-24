@@ -14,22 +14,23 @@ ___
 ##<a name='Flask'></a>Flask Models
 Flask models present three categories of content: People, Species and Planets. The models represent how the data interacts with our database.
 ###People
-* **id**: id of the person in the database
-* **name**: name of the person
-* **height**: height of the person
-* **hair_color**: hair color of the person
-* **skin_color**: skin color of the person
-* **eye_color**: eye color of the person
-* **birth_year**: year in which the person was born
-* **gender**: gender of the person
-* **homeworld**: home world of the person
-* **films**: list of films which the person appears in
-* **species**: specie group of the person
-* **vehicles**: vehicles driven by the person
-* **starships**: starships of the person
-* **url**: url for the person's page
 
-___
+| People | Species | Planets |
+| ------ | ------- | ------- |
+| id | id | id |
+| name | name | name |
+| height | rotation_period | classification |
+| hair_color | diameter | designation |
+| skin_color | climate | average_height |
+| eye_color | gravity | skin_colors |
+| birth_year | terrain | hair_colors |
+| gender | surface_water | eye_colors |
+| homeworld | population | average_lifespan |
+| films | residents | homeworld |
+| species | films | language |
+| vehicles | url | people |
+| starships |  | films |
+| url |  | url |
 
 ##<a name='Back'></a>Back-end Design
 a  
