@@ -11,7 +11,7 @@
 * [Page Diagram](https://github.com/dianaruth/cs373-idb/wiki/Page-Diagram)
 * [Design](https://github.com/dianaruth/cs373-idb/wiki/Design)
   * [Database Design](https://github.com/dianaruth/cs373-idb/wiki/Design#Database)
-  * [Flask Models](https://github.com/dianaruth/cs373-idb/wiki/Flask-Models)
+  * [Flask Models](https://github.com/dianaruth/cs373-idb/wiki/Design#Flask)
   * [Back End Design](https://github.com/dianaruth/cs373-idb/wiki/Back-End-Design)
   * [Front End Design](https://github.com/dianaruth/cs373-idb/wiki/Front-End-Design)
   * [RESTful API Documentation](https://github.com/dianaruth/cs373-idb/wiki/RESTful-API-Documentation)
