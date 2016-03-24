@@ -164,7 +164,7 @@ We received the following JSON response...
 
 ###GET REQUEST Planets from the Star Wars API
 `/planets`  
-We scraped three planets data from the [Star Wars API](https://swapi.co/) using ids of 1, 2, 3.  
+We either scraped all three planets data from the [Star Wars API](https://swapi.co/) by calling `get_planets_data` (which used ids of 1, 2, 3) or just the data for one planet by feeding the id to `get_planet_data`.  
 * **Tatooine**  
 We received the following JSON response...  
 ```  
