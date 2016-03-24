@@ -6,6 +6,8 @@ https://github.com/dianaruth
 
 ###Bio
 
+___
+
 #<a name='Clint'></a>Clint Ascencio
 https://github.com/clintascencio
 ###Roles
@@ -14,6 +16,8 @@ https://github.com/clintascencio
 * Deployment
 
 ###Bio
+
+___
 
 #<a name='Tony'></a>Tony Serino
 https://github.com/TonySerino
@@ -24,3 +28,6 @@ https://github.com/TonySerino
 
 ###Bio
 Computer Science student from Austin. Hobbies are video games and martial arts. 4x collegiate state judo champion. After graduation I will working as a software developer at Spiceworks.
+
+___
+
