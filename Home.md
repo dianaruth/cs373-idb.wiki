@@ -3,6 +3,11 @@
 ###[www.swewars.me](http://www.swewars.me)  
 
 * [About](https://github.com/dianaruth/cs373-idb/wiki/About)
+  * [Diana Ruth]()
+  * [Clint Ascencio]()
+  * [Tony Serino]()
+  * [Jamie Barbosa]()
+  * [Jong Hoon Lim]()
 * [Page Diagram](https://github.com/dianaruth/cs373-idb/wiki/Page-Diagram)
 * [RESTful API Documentation](https://github.com/dianaruth/cs373-idb/wiki/RESTful-API-Documentation)
 * [Database Design](https://github.com/dianaruth/cs373-idb/wiki/Database-Design)
@@ -19,7 +24,7 @@ Team Name: **SWEWars**
   
 | Name           | Main Role              | GitHub URL                       |  
 | -------------- | ---------------------- | -------------------------------- |  
-| [Diana Ruth]     | Front-end Development  | https://github.com/dianaruth     |  
+| [Diana Ruth]()     | Front-end Development  | https://github.com/dianaruth     |  
 | Clint Ascencio | Back-end Development   | https://github.com/clintascencio |  
 | Tony Serino    | Full-stack Development | https://github.com/TonySerino    |  
 | Jamie Barbosa  | Front-end Development  | https://github.com/jamiebarbosa  |  
