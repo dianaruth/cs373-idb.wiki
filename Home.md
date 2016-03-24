@@ -4,7 +4,7 @@ Return of the API
 ---
 [www.swewars.me](http://www.swewars.me)
 ---
-* Introduction
+* [About](https://github.com/dianaruth/cs373-idb/wiki/About)
 * Page Diagram
 * RESTful API Documentation
 * Database Design
