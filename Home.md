@@ -3,7 +3,7 @@
 ###[www.swewars.me](http://www.swewars.me)  
 
 * [About](https://github.com/dianaruth/cs373-idb/wiki/About)
-  * [Diana Ruth](https://github.com/dianaruth/cs373-idb/wiki/Diana-Ruth)
+  * [Diana Ruth](Meet-the-Team#Diana)
   * [Clint Ascencio](https://github.com/dianaruth/cs373-idb/wiki/Clint-Ascencio)
   * [Tony Serino](https://github.com/dianaruth/cs373-idb/wiki/Tony-Serino)
   * [Jamie Barbosa](https://github.com/dianaruth/cs373-idb/wiki/Jamie-Barbosa)
