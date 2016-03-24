@@ -1,5 +1,5 @@
 Welcome to Return of the API!
 ---
 What is the title that comes to your mind when someone mentions "best sci-fi movie of all time"? Of course, the likely answer is Star Wars! Whether you are a hardcore fan of the saga or an unfortunate being who has not had the chance to experience the classics, you may share a common problem. There are countless people, species and planets within the Star Wars Universe. All this information can be a lot to absorb even for a Star Wars veteran, yet alone a complete "noob". Our [IMDB](http://www.imdb.com/) and [Glenn Downing](http://www.cs.utexas.edu/users/downing/) inspired website is here to help all Star Wars fans out there. By providing detailed information within the film's universe, we hope to make your Star Wars experience more approachable, enjoyable and most importantly, EPIC!  
-# Use Cases
+### Use Cases
 blah
