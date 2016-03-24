@@ -4,6 +4,8 @@ For Phase I of the project, static contents were used to display the three model
 
 ###GET REQUEST People from the Star Wars API
 `/people`
+We scraped three people from the [Star Wars API](https://swapi.co/).
+
 
 ###GET REQUEST Species from the Star Wars API
 `/species`
