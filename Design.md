@@ -38,11 +38,14 @@ For our main back-end language, we used Python 3.4.
 ###Flask  
 We used Flask for our Python web development framework.
 
-###SQLAlchemy  
+###SQLAlchemy  (In the later phases)
+For our Flask SQL toolkit, we chose SQLAlchemy. Inactive at this phase.  
 
 ###MySQL (In the later phases)  
+We chose MySQL for our relational database management system. Inactive at this phase.
 
 ###[Star Wars API](http://swapi.co/)  
+At Phase I of the project, we are sending GET Requests to the [Star Wars API](http://swapi.co/) for three people, species and planets. When we receive our JSON responses, we populate the data in the tables on the website.  
 
 
 ___
