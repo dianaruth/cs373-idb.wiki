@@ -6,6 +6,7 @@ https://github.com/dianaruth
 * Initialize Project
 
 ###Bio
+Fourth year student studying electrical engineering and computer science. Loves web development and horses. Getting ready to spend a semester down under in Melbourne, Australia. Thank god I'm not graduating yet.
 
 ___
 
