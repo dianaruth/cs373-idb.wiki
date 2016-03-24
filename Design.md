@@ -34,27 +34,15 @@ Flask Models used for Return of the API:
 | url |  | url |
 
 ##<a name='Back'></a>Back-end Design
-a  
-a  
-a  
-a  
-a  
-a  
-aa  
-a  
+
+JON
 
 ___
 
 
 ## <a name='Front'></a>Front-end Design
-a  
-a  
-a  
-a  
-a  
-a  
-aa  
-a  
+
+JAMIE
 
 ___
 
