@@ -1,7 +1,7 @@
-Return of the API 
----
-[www.swewars.me](http://www.swewars.me)  
----
+###Return of the API 
+
+###[www.swewars.me](http://www.swewars.me)  
+
 * [About](https://github.com/dianaruth/cs373-idb/wiki/About)
 * [Page Diagram](https://github.com/dianaruth/cs373-idb/wiki/Page-Diagram)
 * [RESTful API Documentation](https://github.com/dianaruth/cs373-idb/wiki/RESTful-API-Documentation)
@@ -14,6 +14,7 @@ Return of the API
 * [Hosting](https://github.com/dianaruth/cs373-idb/wiki/Hosting)
 * [Tools and Frameworks Used](https://github.com/dianaruth/cs373-idb/wiki/Tools-and-Frameworks-Used)
 
+###Meet the Team
 Team Name: **SWEWars**
   
 | Name           | Main Role              | GitHub URL                       |  
