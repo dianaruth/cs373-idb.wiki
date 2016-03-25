@@ -3,7 +3,7 @@
 For Phase I of the project, static contents were used to display the three models. To scrape the data, the application sends multiple GET requests to [Star Wars API](https://swapi.co/) in order to GET three people, species and planets. Using the JSON objects that we receive from the [API](https://swapi.co/), we statically populate the tables in the three tabs.
 
 ###GET REQUEST People from the Star Wars API
-`/people`  
+`/get_people`  
 We scraped all three people data from the [Star Wars API](https://swapi.co/) by calling `get_people_data` (which used ids of 1, 2, 3).  
 For one person, we gathered the data feeding the id to `get_person_data`.  
 
@@ -85,7 +85,7 @@ We received the following JSON response...
 ```  
 
 ###GET REQUEST Species from the Star Wars API
-`/species`  
+`/get_species`  
 We scraped all three species data from the [Star Wars API](https://swapi.co/) by calling `get_species_data` (which used ids of 1, 2, 3)  
 For one, we gathered one particular specie's data by feeding the id to `get_s_data`.  
 * **Human**  
@@ -165,7 +165,7 @@ We received the following JSON response...
 
 
 ###GET REQUEST Planets from the Star Wars API
-`/planets`  
+`/get_planets`  
 We either scraped all three planets data from the [Star Wars API](https://swapi.co/) by calling `get_planets_data` (which used ids of 1, 2, 3).  
 For one planet's info, we gathered the data by feeding the id to `get_planet_data`.  
 * **Tatooine**  
