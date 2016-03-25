@@ -6,7 +6,7 @@ For Phase I of the project, static contents were used to display the three model
 `/get_people`  
 We scraped all three people data from the [Star Wars API](https://swapi.co/) by calling `get_people_data` (which used ids of 1, 2, 3).  
 
-###`/get_person/{personID}`  One Person  
+`/get_person/{personID}`  One Person  
 Requests data on a person in SWAPI described by personID and adds a description pulled manually from Wookieepedia. Also includes the ID for the person's homeworld and species.
   
 
