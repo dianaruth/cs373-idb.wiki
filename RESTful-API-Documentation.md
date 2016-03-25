@@ -4,7 +4,8 @@ For Phase I of the project, static contents were used to display the three model
 
 ###GET REQUEST People from the Star Wars API
 `/people`  
-We either scraped all three people data from the [Star Wars API](https://swapi.co/) by calling `get_people_data` (which used ids of 1, 2, 3) or just the data for one person by feeding the id to `get_person_data`.  
+We scraped all three people data from the [Star Wars API](https://swapi.co/) by calling `get_people_data` (which used ids of 1, 2, 3).  
+For one person, we gathered the data feeding the id to `get_person_data`.  
 
 * **Luke Skywalker**  
 We received the following JSON response...  
@@ -85,7 +86,8 @@ We received the following JSON response...
 
 ###GET REQUEST Species from the Star Wars API
 `/species`  
-We either scraped all three species data from the [Star Wars API](https://swapi.co/) by calling `get_species_data` (which used ids of 1, 2, 3) or just the data for one specie by feeding the id to `get_s_data`.  
+We scraped all three species data from the [Star Wars API](https://swapi.co/) by calling `get_species_data` (which used ids of 1, 2, 3)  
+For one, we gathered one particular specie's data by feeding the id to `get_s_data`.  
 * **Human**  
 We received the following JSON response...  
 ```  
@@ -164,7 +166,8 @@ We received the following JSON response...
 
 ###GET REQUEST Planets from the Star Wars API
 `/planets`  
-We either scraped all three planets data from the [Star Wars API](https://swapi.co/) by calling `get_planets_data` (which used ids of 1, 2, 3) or just the data for one planet by feeding the id to `get_planet_data`.  
+We either scraped all three planets data from the [Star Wars API](https://swapi.co/) by calling `get_planets_data` (which used ids of 1, 2, 3).  
+For one planet's info, we gathered the data by feeding the id to `get_planet_data`.  
 * **Tatooine**  
 We received the following JSON response...  
 ```  
