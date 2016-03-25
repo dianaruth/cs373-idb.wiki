@@ -2,3 +2,6 @@ Our website is currently very bare-bones, but as we progress into the next phase
 
 Diagram of website structure
 ![](https://github.com/jamiebarbosa/jamiebarbosa.github.io/blob/master/structure.JPG)
+
+This UML diagram shows the multiplicity between people, places, and species.
+![](https://github.com/jamiebarbosa/jamiebarbosa.github.io/blob/master/uml.JPG)
