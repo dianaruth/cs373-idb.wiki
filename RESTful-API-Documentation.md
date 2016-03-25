@@ -58,7 +58,7 @@ We received the following JSON response...
 }
 ```
 
-* **33BBY**  
+* **R2-D2**  
 We received the following JSON response...  
 ```
 {
