@@ -90,7 +90,9 @@ We received the following JSON response...
 ###GET REQUEST Species from the Star Wars API
 `/get_species`  
 We scraped all three species data from the [Star Wars API](https://swapi.co/) by calling `get_species_data` (which used ids of 1, 2, 3)  
-For one, we gathered one particular specie's data by feeding the id to `get_s_data`.  
+`/get_s/{speciesID}` One Specie  
+Requests data on a species in SWAPI described by speciesID and adds a description pulled manually from Wookieepedia. Also includes the IDs for each species' homeworld and people.
+  
 * **Human**  
 We received the following JSON response...  
 ```  
@@ -170,7 +172,9 @@ We received the following JSON response...
 ###GET REQUEST Planets from the Star Wars API
 `/get_planets`  
 We either scraped all three planets data from the [Star Wars API](https://swapi.co/) by calling `get_planets_data` (which used ids of 1, 2, 3).  
-For one planet's info, we gathered the data by feeding the id to `get_planet_data`.  
+`/get_planet/{planetID}` One Planet  
+Requests data on a planet in SWAPI described by planetID and adds a description pulled manually from Wookieepedia. Also includes the IDs for the planet's residents.  
+
 * **Tatooine**  
 We received the following JSON response...  
 ```  
