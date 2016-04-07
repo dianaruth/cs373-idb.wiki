@@ -1,13 +1,13 @@
 ###https://swapi.co/
 
-For Phase I of the project, static contents were used to display the three models. To scrape the data, the application sends multiple GET requests to [Star Wars API](https://swapi.co/) in order to GET three people, species and planets. Using the JSON objects that we receive from the [API](https://swapi.co/), we statically populate the tables in the three tabs.
+For Phase II of the project, we transitioned from having static content to dynamic content. To scrape the data, we initially send GET requests to [Star Wars API](https://swapi.co/) in order to get all People, all Planets, and all Species. (The exact calls are: /get_people_data , /get_species_data , /get_planets_data) Using the JSON objects that we receive from the [API](https://swapi.co/), we dynamically populate the tables in the three tabs. We then send a GET request when we want to get an individual person, species, or planet's data using /get_person/{personID} , /get_s/{speciesID} , and /get_planet/{planetID}. 
 
 ###GET REQUEST People from the Star Wars API
-`/get_people`  
-Requests data on the first three people in SWAPI and adds a description pulled manually from Wookieepedia. Also includes the ID for each person's homeworld and species.
+`/get_people_data`  
+Requests data on all People from SWAPI. Returns a list of dictionaries with all People and all of their attributes.
 
 `/get_person/{personID}`  One Person  
-Requests data on a person in SWAPI described by personID and adds a description pulled manually from Wookieepedia. Also includes the ID for the person's homeworld and species.
+Requests data on an individual person in SWAPI described by personID and adds a description pulled manually from Wookieepedia. Also includes the ID for the person's homeworld and species.
   
 
 * **Luke Skywalker**  
@@ -89,10 +89,10 @@ We received the following JSON response...
 
 ###GET REQUEST Species from the Star Wars API
 `/get_species`  
-Requests data on the first three species in SWAPI and adds a description pulled manually from Wookieepedia. Also includes the IDs for each species' homeworld and people.  
+Requests data on all of the species in SWAPI and adds a description pulled manually from Wookieepedia. Also includes the IDs for each species' homeworld and people.  
 
 `/get_s/{speciesID}` One Specie  
-Requests data on a species in SWAPI described by speciesID and adds a description pulled manually from Wookieepedia. Also includes the IDs for each species' homeworld and people.
+Requests data on an individual species in SWAPI described by speciesID and adds a description pulled manually from Wookieepedia. Also includes the IDs for each species' homeworld and people.
   
 * **Human**  
 We received the following JSON response...  
@@ -172,10 +172,10 @@ We received the following JSON response...
 
 ###GET REQUEST Planets from the Star Wars API
 `/get_planets`  
-Requests data on the first three planets in SWAPI and adds a description pulled manually from Wookieepedia. Also includes the IDs for each planet's residents.  
+Requests data on all of the planets in SWAPI and adds a description pulled manually from Wookieepedia. Also includes the IDs for each planet's residents.  
 
 `/get_planet/{planetID}` One Planet  
-Requests data on a planet in SWAPI described by planetID and adds a description pulled manually from Wookieepedia. Also includes the IDs for the planet's residents.  
+Requests data on an individiual planet in SWAPI described by planetID and adds a description pulled manually from Wookieepedia. Also includes the IDs for the planet's residents.  
 
 * **Tatooine**  
 We received the following JSON response...  
