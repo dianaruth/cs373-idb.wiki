@@ -89,7 +89,7 @@ We received the following JSON response...
 
 ###GET REQUEST Species from the Star Wars API
 `/get_species`  
-Requests data on all of the species in SWAPI and adds a description pulled manually from Wookieepedia. Also includes the IDs for each species' homeworld and people.  
+Requests data on all of the species in SWAPI and adds a description pulled manually from Wookieepedia. Also includes the IDs for each species' homeworld and people. Returns a list of dictionaries with all Species and all of their attributes. 
 
 `/get_s/{speciesID}` One Specie  
 Requests data on an individual species in SWAPI described by speciesID and adds a description pulled manually from Wookieepedia. Also includes the IDs for each species' homeworld and people.
@@ -172,7 +172,7 @@ We received the following JSON response...
 
 ###GET REQUEST Planets from the Star Wars API
 `/get_planets`  
-Requests data on all of the planets in SWAPI and adds a description pulled manually from Wookieepedia. Also includes the IDs for each planet's residents.  
+Requests data on all of the planets in SWAPI and adds a description pulled manually from Wookieepedia. Also includes the IDs for each planet's residents. Returns a list of dictionaries with all Planets and all of their attributes. 
 
 `/get_planet/{planetID}` One Planet  
 Requests data on an individiual planet in SWAPI described by planetID and adds a description pulled manually from Wookieepedia. Also includes the IDs for the planet's residents.  
