@@ -9,7 +9,7 @@ Requests data on all People from SWAPI. Returns a list of dictionaries with all 
 `/get_person/{personID}`  One Person  
 Requests data on an individual person in SWAPI described by personID and adds a description pulled manually from Wookieepedia. Also includes the ID for the person's homeworld and species.
   
-
+Sample '/get_person/{personID}' calls are shown below:
 * **Luke Skywalker**  
 We received the following JSON response...  
 ```
@@ -93,7 +93,8 @@ Requests data on all of the species in SWAPI and adds a description pulled manua
 
 `/get_s/{speciesID}` One Specie  
 Requests data on an individual species in SWAPI described by speciesID and adds a description pulled manually from Wookieepedia. Also includes the IDs for each species' homeworld and people.
-  
+
+Sample '/get_s/{speciesID}' calls are shown below:  
 * **Human**  
 We received the following JSON response...  
 ```  
@@ -177,6 +178,7 @@ Requests data on all of the planets in SWAPI and adds a description pulled manua
 `/get_planet/{planetID}` One Planet  
 Requests data on an individiual planet in SWAPI described by planetID and adds a description pulled manually from Wookieepedia. Also includes the IDs for the planet's residents.  
 
+Sample '/get_planet/{planetID}' calls are shown below:  
 * **Tatooine**  
 We received the following JSON response...  
 ```  
