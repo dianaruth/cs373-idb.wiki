@@ -5,7 +5,7 @@ We have three tables that we use to populate the data in our website; People, Sp
 people
 ----------------------------------------------------------------------
 | Field       | Type         | Null | Key | Default | Extra          |
-----------------------------------------------------------------------
+|-------------|--------------|------|-----|---------|----------------|
 | id          | int(11)      | NO   | PRI | NULL    | auto_increment |
 | name        | varchar(256) | YES  |     | NULL    |                |
 | gender      | varchar(256) | YES  |     | NULL    |                |
@@ -27,7 +27,7 @@ People table is the largest populated table uses the key variables to interconne
 species
 ---------------------------------------------------------------------------
 | Field            | Type         | Null | Key | Default | Extra          |
----------------------------------------------------------------------------
+|------------------|--------------|------|-----|---------|----------------|
 | id               | int(11)      | NO   | PRI | NULL    | auto_increment |
 | name             | varchar(256) | YES  |     | NULL    |                |
 | classification   | varchar(256) | YES  |     | NULL    |                |
