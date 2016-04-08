@@ -1,1 +1,2 @@
-Since _Return of the API_'s database and back-end functionalities are now set up, unit testing is necessary.
+Since _Return of the API_'s database and back-end functionalities are now set up, unit testing is necessary. We have written several functions to interact and manipulate with our database...  
+### Database
