@@ -6,4 +6,4 @@ Instead of connecting to our MySQL database on the docker container, we have dec
                          homeworld=" ", skin_color=" ", species=" ")`  
 `db.session.add(person1)`  
 `db.session.commit()`  
-will insert a People model into the SQLite database.  
+will insert a People model into the SQLite database. Now we can read the inserted model or write more models into the database.  
