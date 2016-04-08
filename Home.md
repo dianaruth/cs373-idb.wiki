@@ -20,6 +20,9 @@
 * [RESTful API Documentation](https://github.com/dianaruth/cs373-idb/wiki/RESTful-API-Documentation)
 * [Unit Testing](https://github.com/dianaruth/cs373-idb/wiki/Unit-Testing)
 * [Hosting](https://github.com/dianaruth/cs373-idb/wiki/Hosting)
+  * [Overview](Hosting#Overview)
+  * [Docker](Hosting#Docker)
+  * [Namecheap](Hosting#Namecheap)
 * [Tools](https://github.com/dianaruth/cs373-idb/wiki/Tools)
 
 ###[Meet the Team](Meet-the-Team)
