@@ -11,3 +11,4 @@ Creating and connecting a cluster: https://getcarina.com/docs/tutorials/create-c
 Using Docker with a web app: https://getcarina.com/docs/tutorials/develop-a-python-web-application/
 
 ##<a name='Namecheap'></a>Namecheap
+Namecheap allowed us to provide a nice-looking web address instead of an IP address to access the site. 
