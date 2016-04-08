@@ -83,3 +83,6 @@ ___
 The website will eventually have to implement a search capability. The present search bar is just for looks and performs no task.
 
 When we do implement search, we will need to consider if we want to use an existing algorithm or tool or create our own. This will depend on what features we will want our search to have such as: include/exclude punctuation, comma seperated searches, keywords, etc.
+
+## <a name='Pagination'></a>Pagination
+	In order to add pagination functionality to our tables, we used a pre-made AngularJS pagination directive plugin written by Michael Bromley. This plugin was incredibly easy to download and use, and the GitHub repo had instructions and frequently asked questions if we ran into trouble. By simply including the directive's JS file and adding the directive to our tables and pagination, we were easily able to page through our tables even when the sorting order changed. We can also easily adjust the default page size, and this pagination directive will also come in handy when we add our search bar in the next phase.
