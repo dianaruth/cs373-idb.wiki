@@ -7,3 +7,5 @@ Instead of connecting to our MySQL database on the docker container, we have dec
 `db.session.add(person1)`  
 `db.session.commit()`  
 will insert a People model into the SQLite database. Now we can read the inserted model or write more models into the database.  
+### RESTful API
+Within the same tests.py file, we also tested our own implemented RESTful API which sends GET requests to our MySQL database. Since we do not want to alter the production database, we also used the local storage SQLite database to fully populate our tables scraping from a JSON file within our project. Once the database's tables are populated, we can now call our RESTful API located in app.py.
