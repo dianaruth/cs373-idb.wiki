@@ -52,7 +52,7 @@ We chose MySQL for our relational database management system. Inactive at this p
 ###[Star Wars API](http://swapi.co/)  
 At Phase I of the project, we are sending GET Requests to the [Star Wars API](http://swapi.co/) for three people, species and planets. When we receive our JSON responses, we populate the data in the tables on the website.  
 
-
+Now, in Phase II, we are sending GET Requests to the [Star Wars API](http://swapi.co/) for all people, species and planets. We save our json responses to populate the tables on the website.
 ___
 
 
