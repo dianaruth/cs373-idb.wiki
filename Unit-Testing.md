@@ -8,4 +8,16 @@ Instead of connecting to our MySQL database on the docker container, we have dec
 `db.session.commit()`  
 will insert a People model into the SQLite database. Now we can read the inserted model or write more models into the database.  
 ### RESTful API
-Within the same tests.py file, we also tested our own implemented RESTful API which sends GET requests to our MySQL database. Since we do not want to alter the production database, we also used the local storage SQLite database to fully populate our tables scraping from a JSON file within our project. Once the database's tables are populated, we can now call our RESTful API located in app.py. When we make our API calls, however, since we receive a TestResponse Object (the API calls jsonify before returning), we checked to see if we received "404" or a "200 OK" for success. If we receive a "200 OK" we know that the correct JSON is being returned after each request. If we receive a "404" or a NoneType error, we know that we provided the wrong id (we call it 'path' in our API implementation) or there's an error when trying to reach our server.
+Within the same tests.py file, we also tested our own implemented RESTful API which sends GET requests to our MySQL database. Since we do not want to alter the production database, we also used the local storage SQLite database to fully populate our tables scraping from a JSON file within our project. Once the database's tables are populated, we can now call our RESTful API located in app.py. When we make our API calls, however, since we receive a TestResponse Object (the API calls jsonify before returning), we checked to see if we received "404" or a "200 OK" for success. If we receive a "200 OK" we know that the correct JSON is being returned after each request. If we receive a "404" or a NoneType error, we know that we provided the wrong id (we call it 'path' in our API implementation) or there's an error when trying to reach our server.  
+For example:  
+'@app.route("/get_person/<path>")
+def get_person_data(path):
+    """
+    Calls the Star Wars API (www.swapi.com) to obtain information on the person with id "path"
+    Returns data about the person in the form of a JSON object
+    """
+    
+    person = People.query.get(path)
+    json_person = person.serialize
+
+    return jsonify({"person": json_person})'  
