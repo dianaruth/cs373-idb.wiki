@@ -1,6 +1,7 @@
 ###https://swapi.co/
+For Phase I of the project, static contents were used to display the three models. To scrape the data, the application sends multiple GET requests to Star Wars API in order to GET three people, species and planets. Using the JSON objects that we receive from the API, we statically populate the tables in the three tabs.
 
-For Phase II of the project, we transitioned from having static content to dynamic content. To scrape the data, we initially send GET requests to [Star Wars API](https://swapi.co/) in order to get all People, all Planets, and all Species. (The exact calls are: /get_people_data , /get_species_data , /get_planets_data) Using the JSON objects that we receive from the [API](https://swapi.co/), we dynamically populate the tables in the three tabs. We then send a GET request when we want to get an individual person, species, or planet's data using /get_person/{personID} , /get_s/{speciesID} , and /get_planet/{planetID}. 
+Now, for Phase II of the project, we transitioned from having static content to dynamic content. To scrape the data, we initially send GET requests to [Star Wars API](https://swapi.co/) in order to get all People, all Planets, and all Species. (The exact calls are: /get_people_data , /get_species_data , /get_planets_data) Using the JSON objects that we receive from the [API](https://swapi.co/), we dynamically populate the tables in the three tabs. We then send a GET request when we want to get an individual person, species, or planet's data using /get_person/{personID} , /get_s/{speciesID} , and /get_planet/{planetID}. 
 
 ###GET REQUEST People from the Star Wars API
 `/get_people_data`  
