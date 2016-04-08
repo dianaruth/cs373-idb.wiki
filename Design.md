@@ -65,6 +65,7 @@ In app.js, each path is defined and given a partial HTML file to load in each ca
   * For each of people, planets, and species, there is an Angular service that gets all data for the respective model from the back end of the application in the form of a JSON object. The service then passes this JSON object to the respective controller for parsing.
 * one item
   * For each of people, planets, and species, there is an Angular service that gets a specific JSON object from the back end based on an ID that is passed into the service call. The service then passes this JSON object to the respective controller for parsing.  
+  * In Phase 2, we added services to get related models for each of our models based on the output of our API calls. We can get all people that live on a given planet, the native species for a given planet, what species a given person is, and so on. So we created an AngularJS service for each of these API calls so that we can pass the results back into our AngularJS controllers. Each service gets a requested model for a given model and returns the results, which will then be passed to its respective controller.
 
 ###controllers.js
 * table controllers
