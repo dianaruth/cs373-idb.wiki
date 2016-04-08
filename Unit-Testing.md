@@ -12,12 +12,6 @@ Within the same tests.py file, we also tested our own implemented RESTful API wh
 For example:  
 '@app.route("/get_person/<path>")
 def get_person_data(path):
-    """
-    Calls the Star Wars API (www.swapi.com) to obtain information on the person with id "path"
-    Returns data about the person in the form of a JSON object
-    """
-    
     person = People.query.get(path)
     json_person = person.serialize
-
     return jsonify({"person": json_person})'  
