@@ -2,7 +2,7 @@
 Tables
 We have three tables that we use to populate the data in our website; People, Species, Planets. All the data was created by running a script named 'create_db.py'. We run the script by running the command create_db in app.py. Once run, all the data from the json files in the app directory will be stored in our database. If you need to change or repopulate the data be sure you first call the drop_db command in app.py. This we drop all the tables and their schemas. If you try to change the database schema before dropping the tables you will get an arguement error when adding to the tables. Image column are Strings containing the url to image location and description columns are text variables to store large amounts of text. Be sure to convert description variables into strings when converting to json. All serialize functions in models currently cast text to String objects for you, so do not change that. 
 
-people
+###People
 ----------------------------------------------------------------------
 | Field       | Type         | Null | Key | Default | Extra          |
 |-------------|--------------|------|-----|---------|----------------|
@@ -24,7 +24,7 @@ people
 People table is the largest populated table uses the key variables to interconnect with both planets and species. The connection between people and planets are the keys homeworld and name. So to get the planet infomation from a specic person you would query under the condition where people.homeworld is equal to planet.name. The connection between people and species is the species column in people and the name column in species. So to get the species information from a person you would query under the condition where people.species is equal to species.name.
 
 
-species
+###Species
 ---------------------------------------------------------------------------
 | Field            | Type         | Null | Key | Default | Extra          |
 |------------------|--------------|------|-----|---------|----------------|
@@ -41,7 +41,7 @@ species
 
 Species table only has one direct connection to another table. The homeworld column in Species matches the name column in Planets. So if you wanted to get information of a planet with only the species, you query under the condition where species.homeworld is equal to planets.name. If you want to get the list of people from a species the only way to make the connection is through the peoples table. The query you would run is select * from people where species = species.name. 
 
-Planets
+###Planets
 ----------------------------------------------------------------------
 | Field       | Type         | Null | Key | Default | Extra          |
 |-------------|--------------|------|-----|---------|----------------|
@@ -56,11 +56,6 @@ Planets
 ----------------------------------------------------------------------
 
 Planets is our smallest table with 7 variables. This table does not have a direct connection to either people or species in any of their columns. This is because the relationship between planets and people as well as planets and species can be one to many. To get the people from a planet you use the name column in planet and the homeworld column in people. So the query you would run would be select * from people where people.homeworld = planet.name. This also goes for species, in order to get a list of species and their information through a planet you would have to query in the species column under the condition where species.homeworld = planet.name.  
-
-###In the future:
-SQLAlchemy will utilize our Flask models (people, species, planets) to create MySQL database tables on the server. Refer to our [Flask Models below](Design#Flask) for detailed attributes of the database.
-
-There will be a production and a testing database. The reasoning is to manipulate data in the testing database only during development to prevent corruption of the production database.
 
 ___
 
@@ -100,10 +95,11 @@ For our main back-end language, we used Python 3.4.
 We used Flask for our Python web development framework.
 
 ###SQLAlchemy  (In the later phases)
-For our Flask SQL toolkit, we chose SQLAlchemy. Inactive at this phase.  
+For our Flask SQL toolkit, we chose SQLAlchemy. Inactive at this phase. SQLAlchemy utilizes our Flask models (people, species, planets) to create MySQL database tables on the server. Refer to our [Flask Models above](Design#Flask) for detailed attributes of the database. SQLAlchemy is what treats our data as objects when we query.
+ 
 
 ###MySQL (In the later phases)  
-We chose MySQL for our relational database management system. Inactive at this phase.
+We chose MySQL for our relational database management system.
 
 ###[Star Wars API](http://swapi.co/)  
 At Phase I of the project, we are sending GET Requests to the [Star Wars API](http://swapi.co/) for three people, species and planets. When we receive our JSON responses, we populate the data in the tables on the website.  
