@@ -88,11 +88,11 @@ For our main back-end language, we used Python 3.4.
 ###Flask  
 We used Flask for our Python web development framework.
 
-###SQLAlchemy  (In the later phases)
+###SQLAlchemy 
 For our Flask SQL toolkit, we chose SQLAlchemy. Inactive at this phase. SQLAlchemy utilizes our Flask models (people, species, planets) to create MySQL database tables on the server. Refer to our [Flask Models above](Design#Flask) for detailed attributes of the database. SQLAlchemy is what treats our data as objects when we query.
  
 
-###MySQL (In the later phases)  
+###MySQL 
 We chose MySQL for our relational database management system.
 
 ###[Star Wars API](http://swapi.co/)  
