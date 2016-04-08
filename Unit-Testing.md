@@ -1,3 +1,9 @@
 Since _Return of the API_'s database and back-end functionalities are now set up, unit testing is necessary. We have written several functions to interact and manipulate with our database using our models and implemented our own RESTful API.  
 ### Models
-Instead of connecting to our MySQL database on the docker container, we have decided to test our models on a local storage (testing) SQLite. We set the SQLAlchemy URI to `sqlite:////tmp/swewars_test.db`.  Using Python's 
+Instead of connecting to our MySQL database on the docker container, we have decided to test our models on a local storage (testing) SQLite. We set the SQLAlchemy URI to `sqlite:////tmp/swewars_test.db`.  Using Python's flask.ext.testing module, we set up the database for use with create_app, setUp and tearDown functions. Once the database is set up through this initial stage, the database will reset itself to how it is after setUp after each test function call. For testing the People, Planets and Species models, we run dummy operations to the SQLite database and ensure that read/write works correctly using our models.py. For example:  
+`person1 = People(name="Luke Skywalker", gender="male", birth_year="19BBY",
+                         height="172", mass="77", hair_color="blond", eye_color="blue", description=" ", image=" ",
+                         homeworld=" ", skin_color=" ", species=" ")`  
+`db.session.add(person1)`  
+`db.session.commit()`  
+will insert a People model into the SQLite database.  
