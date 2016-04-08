@@ -44,7 +44,7 @@ Species table only has one direct connection to another table. The homeworld col
 Planets
 ----------------------------------------------------------------------
 | Field       | Type         | Null | Key | Default | Extra          |
-----------------------------------------------------------------------
+|-------------|--------------|------|-----|---------|----------------|
 | id          | int(11)      | NO   | PRI | NULL    | auto_increment |
 | name        | varchar(256) | YES  |     | NULL    |                |
 | climate     | varchar(256) | YES  |     | NULL    |                |
