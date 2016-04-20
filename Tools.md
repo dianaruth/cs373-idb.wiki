@@ -9,3 +9,5 @@ Our site is hosted on Rackspace. We are using Carina, a container environment.
 
 #Slack
 For team communication we are utilizing Slack. This is a great service because not only is it a great group chat, but you can integrate it with your GitHub repo. Anytime someone pushes, you get a notification saying who contributed and if the build succeeded on Travis. Gone are the days of checking the commit log - we are in a demand economy now. Slack is available as an app on all platforms.
+
+#PlanIt Poker
