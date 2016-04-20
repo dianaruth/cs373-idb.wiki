@@ -24,6 +24,7 @@
   * [Docker](Hosting#Docker)
   * [Namecheap](Hosting#Namecheap)
 * [Tools](https://github.com/dianaruth/cs373-idb/wiki/Tools)
+  * [PlanIt Poker](Tools#poker)
 
 ###[Meet the Team](Meet-the-Team)
 Team Name: **SWEWars**
