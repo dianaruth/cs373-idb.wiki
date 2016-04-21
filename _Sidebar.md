@@ -22,3 +22,4 @@
   * [Docker](Hosting#Docker)
   * [Namecheap](Hosting#Namecheap)
 * [Tools](https://github.com/dianaruth/cs373-idb/wiki/Tools)
+  * [PlanIt Poker](Tools#PlanItpoker)
