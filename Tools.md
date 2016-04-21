@@ -1,4 +1,4 @@
-````````#Travis CI
+#Travis CI
 We've hooked our GitHub repo up to Travis CI so they can run our tests for us. Travis receives your project, builds, configures, and tests. If Travis succeeded, awesome you're good to go. If not, we've got issues. The great thing about Travis is that it tells you where to look for failures even if it failed during a build.
 
 #Apiary
@@ -11,7 +11,7 @@ Our site is hosted on Rackspace. We are using Carina, a container environment.
 For team communication we are utilizing Slack. This is a great service because not only is it a great group chat, but you can integrate it with your GitHub repo. Anytime someone pushes, you get a notification saying who contributed and if the build succeeded on Travis. Gone are the days of checking the commit log - we are in a demand economy now. Slack is available as an app on all platforms.
 
 #PlanITpoker
-In our final phase, we were required to use planitpoker.com to estimate the amount of time we believed it would take to complete a 'story'. A story is a quick description of a future implementation. The goal of PlanITpoker is to allow dispersed teams to virtually 'vote' or estimate the amount of time the story will take to complete without the bias of other team members since votes are anonymous until everyone has participated. We made 10 stories and estimated the completion time for each. 
+In our final phase, we were required to use [http://planitpoker.com/ ](http://planitpoker.com/) to estimate the amount of time we believed it would take to complete a 'story'. A story is a quick description of a future implementation. The goal of PlanITpoker is to allow dispersed teams to virtually 'vote' or estimate the amount of time the story will take to complete without the bias of other team members since votes are anonymous until everyone has participated. We made 10 stories and estimated the completion time for each. 
 Here are our stories:
 
 1. Create presentation
@@ -24,6 +24,7 @@ Here are our stories:
 2. Fix database credentials
    
    Change naming scheme to match our patterns.
+   
    Estimation: 
 
 3. Fix pagination color
