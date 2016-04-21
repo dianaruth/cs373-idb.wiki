@@ -1,4 +1,4 @@
-``#Travis CI
+````````#Travis CI
 We've hooked our GitHub repo up to Travis CI so they can run our tests for us. Travis receives your project, builds, configures, and tests. If Travis succeeded, awesome you're good to go. If not, we've got issues. The great thing about Travis is that it tells you where to look for failures even if it failed during a build.
 
 #Apiary
@@ -23,36 +23,52 @@ Here are our stories:
 
 2. Fix database credentials
    
+   Change naming scheme to match our patterns.
    Estimation: 
 
 3. Fix pagination color
+    
+   Change the color of our pagination design to improve the site appearance.
 
    Estimation: 
 
 4. Improve technical report
 
-   Estimation: 
-
-5. Implement other api
+   Make sure the wiki has at least 5000 words and documents the search implementation and these stories.
 
    Estimation: 
 
-6. Critique other website
+5. Implement other API
+
+   Create a page that exercises another group's API in an interesting way.
+
+   Estimation: 
+
+6. Critique other group's website
+
+   Write a brief report on another group's project that answers what they did well, what we learned, what can be improved, and what puzzles us.
 
    Estimation: 
 
 7. Critique our website
 
+   Write a brief report on our group's project that answers what we did well, what we learned, what can be improved, and what puzzles us.
+
    Estimation: 
 
 8. Unit tests
 
+   Each group member needs to contribute a substantial amount of unit tests.
+
    Estimation: 
 
 9. Add search back-end
-
+   
+   Implement searching on the database on the back-end. Need to implement 'and' & 'or' search.
    Estimation: 
 
 10. Add search front-end
+
+   Implement front-end search function to display results in an organized way.
 
    Estimation: 
