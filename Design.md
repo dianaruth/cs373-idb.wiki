@@ -126,9 +126,12 @@ ___
 
 
 ## <a name='Search'></a>Search Function
-The website will eventually have to implement a search capability. The present search bar is just for looks and performs no task.
+Our search function was required to produce both _AND_ & _OR_ results when given multiple words to search for. We were also expected to search every column in the database for potential matches. In the beginning, we struggled with finding a library or tool that was compatible with our back-end stack. Flask-WhooshAlchemy wouldn't work because we were using ...[FILL IN INCOMPATIBLE TOOLS HERE]. We also considered sqlalchemy_searchable but we use foreign keys in our models and searchable doesn't support them. Our last resort was to try a brute force approach using "like" clauses to search every model attribute. Luckily, (thanks to another group) we found a Python search engine library called Whoosh. We were able to get this implementation functioning following the documentation [here](https://whoosh.readthedocs.org/en/latest/). The great thing about Whoosh is that it does alot of the hard work for you, all you need to do is properly set up the _Index_, _Schema_, and _searcher_ objects. The Index object holds the location of the text that is going to be searched. [INSERT INDEX SAMPLE CODE] The Schema object parallels with our models to list fields that can then be indexed/searched and/or stored. [INSERT SCHEMA]The Searcher object is what does the actual search through the index.  We used 
 
-When we do implement search, we will need to consider if we want to use an existing algorithm or tool or create our own. This will depend on what features we will want our search to have such as: include/exclude punctuation, comma seperated searches, keywords, etc.
+'with ix.searcher() as searcher:'
+
+to make sure the searcher is automatically closed when we're done with it. (Otherwise, we would have to close it explicitly) The Searcher's 'search()' method takes a Query object and returns a _Results_ object. The Results object, by default, only contains the first 10 matches unless otherwise set by changing the limit. We set 'limit=None' to get all results. Also by default, the _QueryParser_ joins clauses together with _AND_ so we had to add an _OR_ implementation in ourselves.
+
 
 ## <a name='Pagination'></a>Pagination
 In order to add pagination functionality to our tables, we used a pre-made AngularJS pagination directive plugin written by Michael Bromley. This plugin was incredibly easy to download and use, and the GitHub repo had instructions and frequently asked questions if we ran into trouble. By simply including the directive's JS file and adding the directive to our tables and pagination, we were easily able to page through our tables even when the sorting order changed. We can also easily adjust the default page size, and this pagination directive will also come in handy when we add our search bar in the next phase.
