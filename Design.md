@@ -126,21 +126,36 @@ ___
 
 
 ## <a name='Search'></a>Search Function
-Our search function was required to produce both _AND_ & _OR_ results when given multiple words to search for. We were also expected to search every column in the database for potential matches. In the beginning, we struggled with finding a library or tool that was compatible with our back-end stack. Flask-WhooshAlchemy wouldn't work because we were using ...[FILL IN INCOMPATIBLE TOOLS HERE]. We also considered sqlalchemy_searchable but we use foreign keys in our models and searchable doesn't support them. Our last resort was to try a brute force approach using "like" clauses to search every model attribute. Luckily, (thanks to another group) we found a Python search engine library called Whoosh. We were able to get this implementation functioning following the documentation [here](https://whoosh.readthedocs.org/en/latest/). The great thing about Whoosh is that it does alot of the hard work for you, all you need to do is properly set up the _Index_, _Schema_, and _searcher_ objects. The Index object holds the location of the text that is going to be searched. [INSERT INDEX SAMPLE CODE] The Schema objects parallels with our models to list fields that can then be indexed/searched and/or stored. We had to create a schema object for each of our models. Here is what our People schema looked like: 
+Our search function was required to produce both _AND_ & _OR_ results when given multiple words to search for. We were also expected to search every column in the database for potential matches. In the beginning, we struggled with finding a library or tool that was compatible with our back-end stack. Flask-WhooshAlchemy wouldn't work because it was never made compatible with Python3, which we clearly use. We also considered sqlalchemy_searchable but we use foreign keys in our models and searchable doesn't support them. Our last resort was to try a brute force approach using "like" clauses to search every model attribute. Luckily, (thanks to another group) we found a Python search engine library called Whoosh. We were able to get this implementation functioning following the documentation [here](https://whoosh.readthedocs.org/en/latest/). The great thing about Whoosh is that it does alot of the hard work for you, all you need to do is properly set up the _Index_, _Schema_, and _searcher_ objects. The Index object holds the location of the text that is going to be searched. The Schema objects parallels with our models to list fields that can then be indexed/searched and/or stored. We had to create a schema object for each of our models. Here is what our People schema looked like: 
+
 `class PeopleSchema(SchemaClass):
+
     id = ID(stored=True)
+
     name = KEYWORD(stored=True)
+
     gender = KEYWORD(stored=True)
+
     birth_year = KEYWORD(stored=True)
+
     height = KEYWORD(stored=True)
+
     mass = KEYWORD(stored=True)
+
     hair_color = KEYWORD(stored=True)
+
     eye_color = KEYWORD(stored=True)
+
     description = KEYWORD(stored=True)
+
     image = KEYWORD(stored=True)
+
     homeworld = KEYWORD(stored=True)
+
     skin_color = KEYWORD(stored=True)
+
     species = KEYWORD(stored=True)`
+
 The Searcher object is what does the actual search through the index.  We used `with ix.searcher() as searcher:` to make sure the searcher is automatically closed when we're done with it. (Otherwise, we would have to close it explicitly) The Searcher's 'search()' method takes a Query object and returns a _Results_ object. The Results object, by default, only contains the first 10 matches unless otherwise set by changing the limit. We set 'limit=None' to get all results. Also by default, the _QueryParser_ joins clauses together with _AND_ so we had to add an _OR_ implementation in ourselves.
 
 
