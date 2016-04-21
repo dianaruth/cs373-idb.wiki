@@ -15,8 +15,11 @@ In our final phase, we were required to use planitpoker.com to estimate the amou
 Here are our stories:
 
 1. Create presentation
+   
    Create a slide deck to present our final product in class.
+   
    Estimation: 
+
 
 2. Fix database credentials
    
