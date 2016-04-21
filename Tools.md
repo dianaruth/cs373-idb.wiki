@@ -13,6 +13,7 @@ For team communication we are utilizing Slack. This is a great service because n
 #PlanITpoker
 In our final phase, we were required to use planitpoker.com to estimate the amount of time we believed it would take to complete a 'story'. A story is a quick description of a future implementation. The goal of PlanITpoker is to allow dispersed teams to virtually 'vote' or estimate the amount of time the story will take to complete without the bias of other team members since votes are anonymous until everyone has participated. We made 10 stories and estimated the completion time for each. 
 Here are our stories:
+
 | x| Story                        |
 |--|------------------------------|
 |1 | Create presentation          |
